@@ -1,0 +1,12 @@
+{
+ "csv": [
+  "records/runC_temporal/cv_tiles.csv"
+ ],
+ "out": "analysis/runC_temporal",
+ "unit": "date",
+ "block_px": 1200,
+ "n_boot": 4000,
+ "ref": null,
+ "split_by": "mode",
+ "seed": 20261029
+}

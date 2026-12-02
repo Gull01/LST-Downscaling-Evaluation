@@ -1,0 +1,62 @@
+{
+ "crs": "EPSG:32643",
+ "transform": [
+  10.0,
+  0.0,
+  300200.0,
+  0.0,
+  -10.0,
+  3742100.0
+ ],
+ "shape": [
+  3410,
+  3790
+ ],
+ "coarse_res": 100,
+ "fine_res": 10,
+ "tile": 400,
+ "stride": 200,
+ "modis_window": {
+  "col0": 28860,
+  "row0": 6740,
+  "height": 44,
+  "width": 74
+ },
+ "fine_channels": [
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "B8A",
+  "B11",
+  "B12",
+  "CS",
+  "VV",
+  "VH",
+  "XPR",
+  "MS",
+  "NDVI",
+  "ALBEDO",
+  "EMIS"
+ ],
+ "mask_channels": [
+  "s2_valid",
+  "opt_clear",
+  "sar_valid"
+ ],
+ "era5_channels": [
+  "t2m",
+  "u10",
+  "v10",
+  "ssrd",
+  "skt"
+ ],
+ "landsat_channels": [
+  "st_tm",
+  "unc",
+  "valid"
+ ]
+}

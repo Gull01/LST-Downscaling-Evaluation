@@ -1,0 +1,6 @@
+{
+ "efficiency_max_err_K": 3.552713678800501e-15,
+ "ig_completeness_err_K": 3.813928924500942e-05,
+ "shap_check": "shap.KernelExplainer vs exact (tile-mean T): max |\u0394\u03c6| = 1.60e-14 K",
+ "tiles": 24
+}

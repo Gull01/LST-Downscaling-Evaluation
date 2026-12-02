@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the evaluation design, please cite it as below."
+title: "Code and evaluation records for: Temporal leakage and single-reference validation mislead the evaluation of land surface temperature downscaling"
+authors:
+  - family-names: Nawaz
+    given-names: Gul
+    affiliation: "National University of Sciences and Technology (NUST), Islamabad, Pakistan"
+type: software
+license: MIT
+repository-code: "https://github.com/Gull01/LST-Downscaling-Evaluation"
+version: 1.0.0
+date-released: 2026-12-02
+keywords:
+  - land surface temperature
+  - downscaling
+  - cross-validation
+  - temporal leakage
+  - MODIS
+  - Landsat
+  - ECOSTRESS

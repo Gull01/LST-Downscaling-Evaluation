@@ -1,0 +1,12 @@
+{
+ "csv": [
+  "records/runD_transfer_lahore/transfer_tiles.csv"
+ ],
+ "out": "analysis/runD_transfer_lahore",
+ "unit": "date",
+ "block_px": 1200,
+ "n_boot": 4000,
+ "ref": "phyco_student",
+ "split_by": "mode",
+ "seed": 20261029
+}
